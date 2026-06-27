@@ -1,0 +1,33 @@
+body {
+      padding: 40px;
+      font-family: Arial, sans-serif;
+    }
+
+.card-list {
+      list-style: none;
+      display: flex;
+      justify-content: space-evenly;
+      
+    }
+    
+ .card {
+      background: #cce8f4;
+      border: 1.5px solid #aed6f1;
+      border-radius: 14px;
+      width: 260px;
+      padding: 12px;
+      text-align: center;
+    }
+ 
+.par {
+       margin-top: 12px;
+      margin-bottom: 4px;
+      font-weight: bold;
+      color: #1a1a1a; 
+    }
+
+.img {
+       width: 100%;
+      border-radius: 10px;
+      display: block; 
+    }
